@@ -2,6 +2,10 @@
 
 # Laravel Go Markdown for Agents
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-markdown-for-agents?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-markdown-for-agents/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-markdown-for-agents?style=flat-square)](LICENSE.md)
+
 Serve Markdown to AI agents in [Laravel for Go](https://go.laravel.com). A web middleware converts `text/html` responses to `text/markdown` when the client's `Accept` prefers it:
 
 - only the main content (`<main>`, else `<body>`), without scripts, navigation, footers or forms;
